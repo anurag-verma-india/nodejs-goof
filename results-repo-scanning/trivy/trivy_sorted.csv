@@ -1,0 +1,181 @@
+"CVE","Severity","Package","Version","Title","Severity-Number"
+"CVE-2023-45133","critical","babel-traverse","6.26.0","babel: arbitrary code execution",1
+"CVE-2020-7610","critical","bson","0.4.23","bson: Deserialization of Untrusted Data could result in Code injection or Excessive CPU load",1
+"CVE-2017-1000228","critical","ejs","0.8.8","nodejs ejs versions older than 2.5.3 is vulnerable to remote code exec ...",1
+"CVE-2022-29078","critical","ejs","0.8.8","ejs: server-side template injection in outputFunctionName",1
+"CVE-2017-1000228","critical","ejs","1.0.0","nodejs ejs versions older than 2.5.3 is vulnerable to remote code exec ...",1
+"CVE-2022-29078","critical","ejs","1.0.0","ejs: server-side template injection in outputFunctionName",1
+"CVE-2020-7699","critical","express-fileupload","0.0.5","Prototype Pollution in express-fileupload",1
+"CVE-2025-7783","critical","form-data","2.3.3","form-data: Unsafe random function in form-data",1
+"CVE-2019-19919","critical","handlebars","4.0.11","nodejs-handlebars: prototype pollution leading to remote code execution via crafted payloads",1
+"CVE-2021-23369","critical","handlebars","4.0.11","nodejs-handlebars: Remote code execution when compiling untrusted compile templates with strict:true option",1
+"CVE-2021-23383","critical","handlebars","4.0.11","nodejs-handlebars: Remote code execution when compiling untrusted compile templates with compat:true option",1
+"CVE-2019-19919","critical","handlebars","4.0.14","nodejs-handlebars: prototype pollution leading to remote code execution via crafted payloads",1
+"CVE-2021-23369","critical","handlebars","4.0.14","nodejs-handlebars: Remote code execution when compiling untrusted compile templates with strict:true option",1
+"CVE-2021-23383","critical","handlebars","4.0.14","nodejs-handlebars: Remote code execution when compiling untrusted compile templates with compat:true option",1
+"CVE-2021-3918","critical","json-schema","0.2.3","nodejs-json-schema: Prototype pollution vulnerability",1
+"CVE-2019-10744","critical","lodash","4.17.10","nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties",1
+"CVE-2019-10744","critical","lodash","4.17.4","nodejs-lodash: prototype pollution in defaultsDeep function leading to modifying properties",1
+"CVE-2021-44906","critical","minimist","0.0.10","minimist: prototype pollution",1
+"CVE-2021-44906","critical","minimist","0.0.8","minimist: prototype pollution",1
+"CVE-2021-44906","critical","minimist","1.2.0","minimist: prototype pollution",1
+"CVE-2021-44906","critical","minimist","1.2.5","minimist: prototype pollution",1
+"CVE-2019-10746","critical","mixin-deep","1.3.1","nodejs-mixin-deep: prototype pollution in function mixin-deep",1
+"CVE-2019-17426","critical","mongoose","4.2.4","Improper Input Validation in Automattic Mongoose",1
+"CVE-2023-3696","critical","mongoose","4.2.4","Mongoose Prototype Pollution vulnerability",1
+"CVE-2025-23061","critical","mongoose","4.2.4","Mongoose search injection vulnerability",1
+"CVE-2019-10747","critical","set-value","0.4.3","nodejs-set-value: prototype pollution in function set-value",1
+"CVE-2019-10747","critical","set-value","2.0.0","nodejs-set-value: prototype pollution in function set-value",1
+"CVE-2025-9288","critical","sha.js","2.4.11","sha.js: Missing type checks leading to hash rewind and passing on crafted data",1
+"CVE-2020-8158","critical","typeorm","0.2.24","TypeORM vulnerable to MAID and Prototype Pollution",1
+"CVE-2022-33171","critical","typeorm","0.2.24","SQL injection in typeORM",1
+"CVE-2021-23358","critical","underscore","1.9.1","nodejs-underscore: Arbitrary code execution via the template function",1
+"CVE-2018-1002204","high","adm-zip","0.4.7","nodejs-adm-zip: arbitrary file write vulnerability / arbitrary code execution using a specially crafted zip file",2
+"CVE-2021-3807","high","ansi-regex","3.0.0","nodejs-ansi-regex: Regular expression denial of service (ReDoS) matching ANSI escape codes",2
+"CVE-2021-3807","high","ansi-regex","4.1.0","nodejs-ansi-regex: Regular expression denial of service (ReDoS) matching ANSI escape codes",2
+"CVE-2021-3807","high","ansi-regex","5.0.0","nodejs-ansi-regex: Regular expression denial of service (ReDoS) matching ANSI escape codes",2
+"CVE-2021-43138","high","async","2.6.3","async: Prototype Pollution in async",2
+"CVE-2024-45590","high","body-parser","1.9.0","body-parser: Denial of Service Vulnerability in body-parser",2
+"CVE-2024-4068","high","braces","2.3.2","braces: fails to limit the number of characters it can handle",2
+"CVE-2024-21538","high","cross-spawn","4.0.2","cross-spawn: regular expression denial of service",2
+"CVE-2024-21538","high","cross-spawn","5.1.0","cross-spawn: regular expression denial of service",2
+"CVE-2017-20165","high","debug","2.2.0","A vulnerability classified as problematic has been found in debug-js d ...",2
+"CVE-2022-38900","high","decode-uri-component","0.2.0","decode-uri-component: improper input validation resulting in DoS",2
+"CVE-2022-24434","high","dicer","0.3.0","dicer: nodejs service crash by sending a crafted payload",2
+"GHSA-h6ch-v84p-w6p9","high","diff","1.4.0","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2021-4264","high","dustjs-linkedin","2.5.0","dustjs-linkedin vulnerable to Prototype Pollution",2
+"CVE-2017-1000189","high","ejs","0.8.8","nodejs-ejs: Denial of Service via renderFile() by overriding localNames",2
+"CVE-2017-1000189","high","ejs","1.0.0","nodejs-ejs: Denial of Service via renderFile() by overriding localNames",2
+"CVE-2022-27261","high","express-fileupload","0.0.5","Express-FileUpload Arbitrary File Overwrite",2
+"CVE-2017-16119","high","fresh","0.2.4","nodejs-fresh: Regular expression denial of service when parsing crafted user input",2
+"CVE-2019-20920","high","handlebars","4.0.11","nodejs-handlebars: lookup helper fails to properly validate templates allowing for arbitrary JavaScript execution",2
+"CVE-2019-20922","high","handlebars","4.0.11","nodejs-handlebars: an endless loop while processing specially-crafted templates leads to DoS",2
+"GHSA-2cf5-4w76-r9qv","high","handlebars","4.0.11","Arbitrary Code Execution in handlebars",2
+"GHSA-g9r4-xpmj-mj65","high","handlebars","4.0.11","Prototype Pollution in handlebars",2
+"GHSA-q2c6-c6pm-g3gh","high","handlebars","4.0.11","Arbitrary Code Execution in handlebars",2
+"GHSA-q42p-pg8m-cqh6","high","handlebars","4.0.11","Prototype Pollution in handlebars",2
+"CVE-2019-20920","high","handlebars","4.0.14","nodejs-handlebars: lookup helper fails to properly validate templates allowing for arbitrary JavaScript execution",2
+"CVE-2019-20922","high","handlebars","4.0.14","nodejs-handlebars: an endless loop while processing specially-crafted templates leads to DoS",2
+"GHSA-2cf5-4w76-r9qv","high","handlebars","4.0.14","Arbitrary Code Execution in handlebars",2
+"GHSA-g9r4-xpmj-mj65","high","handlebars","4.0.14","Prototype Pollution in handlebars",2
+"GHSA-q2c6-c6pm-g3gh","high","handlebars","4.0.14","Arbitrary Code Execution in handlebars",2
+"CVE-2020-7788","high","ini","1.1.0","nodejs-ini: Prototype pollution via malicious INI file",2
+"CVE-2020-7788","high","ini","1.3.5","nodejs-ini: Prototype pollution via malicious INI file",2
+"NSWG-ECO-328","high","jquery","2.2.4","Cross-Site Scripting (XSS)",2
+"CVE-2020-13110","high","kerberos","0.0.24","DLL Injection in kerberos",2
+"CVE-2019-20149","high","kind-of","6.0.2","nodejs-kind-of: ctorName in index.js allows external user input to overwrite certain internal attributes",2
+"CVE-2018-16487","high","lodash","4.17.10","lodash: Prototype pollution in utilities function",2
+"CVE-2020-8203","high","lodash","4.17.10","nodejs-lodash: prototype pollution in zipObjectDeep function",2
+"CVE-2021-23337","high","lodash","4.17.10","nodejs-lodash: command injection via template",2
+"CVE-2018-16487","high","lodash","4.17.4","lodash: Prototype pollution in utilities function",2
+"CVE-2020-8203","high","lodash","4.17.4","nodejs-lodash: prototype pollution in zipObjectDeep function",2
+"CVE-2021-23337","high","lodash","4.17.4","nodejs-lodash: command injection via template",2
+"CVE-2017-16114","high","marked","0.3.5","The marked module is vulnerable to a regular expression denial of serv ...",2
+"CVE-2022-21680","high","marked","0.3.5","marked: regular expression block.def may lead Denial of Service",2
+"CVE-2022-21681","high","marked","0.3.5","marked: regular expression inline.reflinkSearch may lead Denial of Service",2
+"CVE-2017-16138","high","mime","1.2.11","nodejs-mime: Regular expression Denial of Service",2
+"CVE-2017-16138","high","mime","1.3.4","nodejs-mime: Regular expression Denial of Service",2
+"CVE-2022-3517","high","minimatch","3.0.4","nodejs-minimatch: ReDoS via the braceExpand function",2
+"CVE-2026-26996","high","minimatch","3.0.4","minimatch: minimatch: Denial of Service via specially crafted glob patterns",2
+"CVE-2017-18214","high","moment","2.15.1","nodejs-moment: Regular expression denial of service",2
+"CVE-2022-24785","high","moment","2.15.1","Moment.js: Path traversal  in moment.locale",2
+"GHSA-mh5c-679w-hh4r","high","mongodb","2.0.46","Denial of Service in mongodb",2
+"CVE-2022-2564","high","mongoose","4.2.4","automattic/mongoose vulnerable to Prototype pollution via Schema.path",2
+"CVE-2024-53900","high","mongoose","4.2.4","Mongoose search injection vulnerability",2
+"CVE-2018-16490","high","mpath","0.1.1","nodejs-mpath: prototype pollution in Object.prototype",2
+"CVE-2016-10539","high","negotiator","0.2.8","negotiator is an HTTP content negotiator for Node.js and is used by ma ...",2
+"NSWG-ECO-106","high","negotiator","0.2.8","Regular Expression Denial of Service",2
+"CVE-2016-10539","high","negotiator","0.4.9","negotiator is an HTTP content negotiator for Node.js and is used by ma ...",2
+"NSWG-ECO-106","high","negotiator","0.4.9","Regular Expression Denial of Service",2
+"CVE-2016-10539","high","negotiator","0.5.3","negotiator is an HTTP content negotiator for Node.js and is used by ma ...",2
+"NSWG-ECO-106","high","negotiator","0.5.3","Regular Expression Denial of Service",2
+"NSWG-ECO-431","high","npmconf","0.0.24","Out-of-bounds Read",2
+"CVE-2024-45296","high","path-to-regexp","0.1.3","path-to-regexp: Backtracking regular expressions cause ReDoS",2
+"CVE-2024-52798","high","path-to-regexp","0.1.3","path-to-regexp: path-to-regexp Unpatched `path-to-regexp` ReDoS in 0.1.x",2
+"CVE-2017-1000048","high","qs","2.2.4","nodejs-qs: Prototype override protection bypass",2
+"CVE-2022-24999","high","qs","2.2.4","express: ""qs"" prototype poisoning causes the hang of the node process",2
+"CVE-2025-15284","high","qs","2.2.4","qs: qs: Denial of Service via improper input validation in array parsing",2
+"CVE-2017-1000048","high","qs","2.4.2","nodejs-qs: Prototype override protection bypass",2
+"CVE-2022-24999","high","qs","2.4.2","express: ""qs"" prototype poisoning causes the hang of the node process",2
+"CVE-2025-15284","high","qs","2.4.2","qs: qs: Denial of Service via improper input validation in array parsing",2
+"CVE-2022-24999","high","qs","6.5.2","express: ""qs"" prototype poisoning causes the hang of the node process",2
+"CVE-2025-15284","high","qs","6.5.2","qs: qs: Denial of Service via improper input validation in array parsing",2
+"CVE-2022-25883","high","semver","5.5.0","nodejs-semver: Regular expression denial of service",2
+"CVE-2022-25883","high","semver","5.7.0","nodejs-semver: Regular expression denial of service",2
+"CVE-2021-23440","high","set-value","0.4.3","nodejs-set-value: type confusion allows bypass of CVE-2019-10747",2
+"CVE-2021-23440","high","set-value","2.0.0","nodejs-set-value: type confusion allows bypass of CVE-2019-10747",2
+"CVE-2025-60542","high","typeorm","0.2.24","TypeORM: SQL Injection via crafted request to repository.save or repository.update",2
+"CVE-2025-12758","high","validator","13.5.2","Validator is Vulnerable to Incomplete Filtering of One or More Instances of Special Elements",2
+"CVE-2020-7774","high","y18n","3.2.1","nodejs-y18n: prototype pollution vulnerability",2
+"CVE-2020-7774","high","y18n","4.0.0","nodejs-y18n: prototype pollution vulnerability",2
+"CVE-2020-15366","medium","ajv","6.10.2","nodejs-ajv: prototype pollution via crafted JSON schema in ajv.validate function",3
+"CVE-2025-69873","medium","ajv","6.10.2","ajv: ReDoS via $data reference",3
+"CVE-2020-8244","medium","bl","2.2.0","nodejs-bl: buffer over-read vulnerability leads to corrupted BufferList which can result in uninitialized memory being leaked",3
+"CVE-2019-2391","medium","bson","0.4.23","Incorrect parsing of certain JSON input may result in js-bson not corr ...",3
+"CVE-2017-1000188","medium","ejs","0.8.8","nodejs-ejs: Cross-site scripting via ejs.renderFile()",3
+"CVE-2024-33883","medium","ejs","0.8.8","The ejs (aka Embedded JavaScript templates) package before 3.1.10 for  ...",3
+"CVE-2017-1000188","medium","ejs","1.0.0","nodejs-ejs: Cross-site scripting via ejs.renderFile()",3
+"CVE-2024-33883","medium","ejs","1.0.0","The ejs (aka Embedded JavaScript templates) package before 3.1.10 for  ...",3
+"CVE-2024-29041","medium","express","4.12.4","express: cause malformed URLs to be evaluated",3
+"GHSA-f52g-6jhx-586p","medium","handlebars","4.0.11","Denial of Service in handlebars",3
+"NSWG-ECO-519","medium","handlebars","4.0.11","Denial of Service",3
+"GHSA-f52g-6jhx-586p","medium","handlebars","4.0.14","Denial of Service in handlebars",3
+"NSWG-ECO-519","medium","handlebars","4.0.14","Denial of Service",3
+"CVE-2021-32822","medium","hbs","4.0.4","Insertion of Sensitive Information into Externally-Accessible File or Directory and Exposure of Sensitive Information to an Unauthorized Actor in hbs",3
+"CVE-2020-26237","medium","highlight.js","9.18.1","nodejs-highlight-js: prototype pollution via a crafted HTML code block",3
+"GHSA-7wwv-vh3v-89cq","medium","highlight.js","9.18.1","ReDOS vulnerabities: multiple grammars",3
+"CVE-2021-23362","medium","hosted-git-info","2.6.0","nodejs-hosted-git-info: Regular Expression denial of service via shortcutMatch in fromUrl()",3
+"CVE-2015-9251","medium","jquery","2.2.4","jquery: Cross-site scripting via cross-domain ajax requests",3
+"CVE-2019-11358","medium","jquery","2.2.4","jquery: Prototype pollution in object's prototype leading to denial of service, remote code execution, or property injection",3
+"CVE-2020-11022","medium","jquery","2.2.4","jquery: Cross-site scripting due to improper injQuery.htmlPrefilter method",3
+"CVE-2020-11023","medium","jquery","2.2.4","jquery: Untrusted code execution via <option> tag in HTML passed to DOM manipulation methods",3
+"CVE-2025-64718","medium","js-yaml","3.13.1","js-yaml: js-yaml prototype pollution in merge",3
+"CVE-2019-1010266","medium","lodash","4.17.10","lodash: uncontrolled resource consumption in Data handler causing denial of service",3
+"CVE-2020-28500","medium","lodash","4.17.10","nodejs-lodash: ReDoS via the toNumber, trim and trimEnd functions",3
+"CVE-2025-13465","medium","lodash","4.17.10","lodash: prototype pollution in _.unset and _.omit functions",3
+"CVE-2025-13465","medium","lodash","4.17.21","lodash: prototype pollution in _.unset and _.omit functions",3
+"CVE-2019-1010266","medium","lodash","4.17.4","lodash: uncontrolled resource consumption in Data handler causing denial of service",3
+"CVE-2020-28500","medium","lodash","4.17.4","nodejs-lodash: ReDoS via the toNumber, trim and trimEnd functions",3
+"CVE-2025-13465","medium","lodash","4.17.4","lodash: prototype pollution in _.unset and _.omit functions",3
+"CVE-2016-10531","medium","marked","0.3.5","marked is an application that is meant to parse and compile markdown.  ...",3
+"CVE-2017-1000427","medium","marked","0.3.5","marked version 0.3.6 and earlier is vulnerable to an XSS attack in the ...",3
+"CVE-2018-25110","medium","marked","0.3.5","Marked prior to version 0.3.17 is vulnerable to a Regular Expression D ...",3
+"NSWG-ECO-101","medium","marked","0.3.5","Sanitization bypass using HTML Entities",3
+"GHSA-4xcv-9jjx-gfj3","medium","mem","1.1.0","Denial of Service in mem",3
+"CVE-2024-4067","medium","micromatch","3.1.10","micromatch: vulnerable to Regular Expression Denial of Service",3
+"CVE-2020-7598","medium","minimist","0.0.10","nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using a constructor or __proto__ payload",3
+"CVE-2020-7598","medium","minimist","0.0.8","nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using a constructor or __proto__ payload",3
+"CVE-2020-7598","medium","minimist","1.2.0","nodejs-minimist: prototype pollution allows adding or modifying properties of Object.prototype using a constructor or __proto__ payload",3
+"GHSA-r5xw-q988-826m","medium","mongoose","4.2.4","Remote Memory Exposure in mongoose",3
+"NSWG-ECO-394","medium","mongoose","4.2.4","Remote Memory Exposure",3
+"CVE-2021-23438","medium","mpath","0.1.1","mpath: type confusion can lead to a bypass of CVE-2018-16490",3
+"CVE-2020-35149","medium","mquery","1.6.3","mquery: Code injection via merge or clone operation",3
+"CVE-2015-8315","medium","ms","0.6.2","nodejs-ms: regular expression denial of service",3
+"CVE-2017-20162","medium","ms","0.6.2","Vercel ms Inefficient Regular Expression Complexity vulnerability",3
+"CVE-2017-20162","medium","ms","0.7.1","Vercel ms Inefficient Regular Expression Complexity vulnerability",3
+"CVE-2017-20162","medium","ms","0.7.3","Vercel ms Inefficient Regular Expression Complexity vulnerability",3
+"GHSA-57cf-349j-352g","medium","npmconf","0.0.24","Out-of-bounds Read in npmconf",3
+"CVE-2021-23343","medium","path-parse","1.0.5","nodejs-path-parse: ReDoS via splitDeviceRe, splitTailRe and splitPathRe",3
+"CVE-2023-28155","medium","request","2.88.0","request: bypass of SSRF mitigations when following a cross-protocol redirect",3
+"CVE-2015-8855","medium","semver","1.1.4","nodejs-semver: npm Regular Expression Denial of Service during package versions parsing",3
+"CVE-2014-3744","medium","st","0.2.4","Directory Traversal",3
+"CVE-2017-16224","medium","st","0.2.4","Open Redirect in st",3
+"CVE-2023-26136","medium","tough-cookie","2.4.3","tough-cookie: prototype pollution in cookie memstore",3
+"CVE-2021-3765","medium","validator","13.5.2","validator: Inefficient Regular Expression Complexity in Validator.js",3
+"CVE-2025-56200","medium","validator","13.5.2","validator.js has a URL validation bypass vulnerability in its isURL function",3
+"GHSA-xx4c-jj58-r7x6","medium","validator","13.5.2","Inefficient Regular Expression Complexity in Validator.js",3
+"CVE-2023-0842","medium","xml2js","0.4.23","node-xml2js: xml2js is vulnerable to prototype pollution",3
+"CVE-2020-7608","medium","yargs-parser","8.1.0","nodejs-yargs-parser: prototype pollution vulnerability",3
+"CVE-2020-7608","medium","yargs-parser","9.0.2","nodejs-yargs-parser: prototype pollution vulnerability",3
+"CVE-2025-5889","low","brace-expansion","1.1.11","brace-expansion: juliangruber brace-expansion index.js expand redos",4
+"CVE-2024-47764","low","cookie","0.1.2","cookie: cookie accepts cookie name, path, and domain with out of bounds characters",4
+"CVE-2024-47764","low","cookie","0.4.1","cookie: cookie accepts cookie name, path, and domain with out of bounds characters",4
+"CVE-2017-16137","low","debug","2.2.0","nodejs-debug: Regular expression Denial of Service",4
+"CVE-2017-16137","low","debug","4.1.1","nodejs-debug: Regular expression Denial of Service",4
+"CVE-2026-24001","low","diff","1.4.0","jsdiff: denial of service vulnerability in parsePatch and applyPatch",4
+"CVE-2024-43796","low","express","4.12.4","express: Improper Input Handling in Express Redirects",4
+"GHSA-q3w9-g74q-vp5f","low","express-fileupload","0.0.5","Denial of Service in express-fileupload",4
+"CVE-2018-3721","low","lodash","4.17.4","lodash: Prototype pollution in utilities function",4
+"CVE-2025-7339","low","on-headers","1.0.2","on-headers: on-headers vulnerable to http response header manipulation",4
+"CVE-2024-43799","low","send","0.12.3","send: Code Execution Vulnerability in Send Library",4
+"CVE-2024-43800","low","serve-static","1.9.3","serve-static: Improper Sanitization in serve-static",4

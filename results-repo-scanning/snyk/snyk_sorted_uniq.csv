@@ -1,0 +1,188 @@
+"CVE","Severity","Package","Version","Title","Severity-Number"
+"CVE-2014-3744","medium","st","0.2.4","Directory Traversal",3
+"CVE-2015-8315","medium","ms","0.6.2","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2015-8855","medium","semver","1.1.4","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2015-9251","medium","jquery","2.2.4","Cross-site Scripting (XSS)",3
+"CVE-2016-10531","high","marked","0.3.5","Cross-site Scripting (XSS)",2
+"CVE-2016-10539","high","negotiator","0.2.8","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2016-10539","high","negotiator","0.4.9","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2016-10539","high","negotiator","0.5.3","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2017-1000048","high","qs","2.2.4","Prototype Override Protection Bypass",2
+"CVE-2017-1000048","high","qs","2.4.2","Prototype Override Protection Bypass",2
+"CVE-2017-1000188","medium","ejs","0.8.8","Cross-site Scripting (XSS)",3
+"CVE-2017-1000188","medium","ejs","1.0.0","Cross-site Scripting (XSS)",3
+"CVE-2017-1000189","medium","ejs","0.8.8","Denial of Service (DoS)",3
+"CVE-2017-1000189","medium","ejs","1.0.0","Denial of Service (DoS)",3
+"CVE-2017-1000228","high","ejs","0.8.8","Arbitrary Code Execution",2
+"CVE-2017-1000228","high","ejs","1.0.0","Arbitrary Code Execution",2
+"CVE-2017-1000427","high","marked","0.3.5","Cross-site Scripting (XSS)",2
+"CVE-2017-16114","high","marked","0.3.5","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2017-16119","high","fresh","0.2.4","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2017-16137","low","debug","2.2.0","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2017-16137","low","debug","4.1.1","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2017-16138","low","mime","1.2.11","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2017-16138","low","mime","1.3.4","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2017-16224","medium","st","0.2.4","Open Redirect",3
+"CVE-2017-18214","low","moment","2.15.1","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2017-20162","low","ms","0.6.2","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2017-20162","low","ms","0.7.1","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2017-20162","low","ms","0.7.3","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2018-1002204","critical","adm-zip","0.4.7","Arbitrary File Write via Archive Extraction (Zip Slip)",1
+"CVE-2018-16487","high","lodash","4.17.10","Prototype Pollution",2
+"CVE-2018-16487","high","lodash","4.17.4","Prototype Pollution",2
+"CVE-2018-25110","high","marked","0.3.5","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2018-3721","medium","lodash","4.17.4","Prototype Pollution",3
+"CVE-2019-1010266","medium","lodash","4.17.10","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2019-1010266","medium","lodash","4.17.4","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2019-10744","high","lodash","4.17.10","Prototype Pollution",2
+"CVE-2019-10744","high","lodash","4.17.4","Prototype Pollution",2
+"CVE-2019-10746","high","mixin-deep","1.3.1","Prototype Pollution",2
+"CVE-2019-10747","high","set-value","0.4.3","Prototype Pollution",2
+"CVE-2019-10747","high","set-value","2.0.0","Prototype Pollution",2
+"CVE-2019-11358","medium","jquery","2.2.4","Prototype Pollution",3
+"CVE-2019-17426","medium","mongoose","4.2.4","Information Exposure",3
+"CVE-2019-19919","high","handlebars","4.0.11","Prototype Pollution",2
+"CVE-2019-19919","high","handlebars","4.0.14","Prototype Pollution",2
+"CVE-2019-20149","low","kind-of","6.0.2","Validation Bypass",4
+"CVE-2019-20920","high","handlebars","4.0.11","Arbitrary Code Execution",2
+"CVE-2019-20920","high","handlebars","4.0.14","Arbitrary Code Execution",2
+"CVE-2019-20922","high","handlebars","4.0.11","Denial of Service (DoS)",2
+"CVE-2019-20922","high","handlebars","4.0.14","Denial of Service (DoS)",2
+"CVE-2020-11022","medium","jquery","2.2.4","Cross-site Scripting (XSS)",3
+"CVE-2020-11023","medium","jquery","2.2.4","Cross-site Scripting (XSS)",3
+"CVE-2020-13110","high","kerberos","0.0.24","DLL Injection",2
+"CVE-2020-15366","high","ajv","6.10.2","Prototype Pollution",2
+"CVE-2020-26237","medium","highlight.js","9.18.1","Prototype Pollution",3
+"CVE-2020-28500","medium","lodash","4.17.10","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2020-28500","medium","lodash","4.17.4","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2020-35149","high","mquery","1.6.3","Prototype Pollution",2
+"CVE-2020-7598","medium","minimist","0.0.10","Prototype Pollution",3
+"CVE-2020-7598","medium","minimist","0.0.8","Prototype Pollution",3
+"CVE-2020-7598","medium","minimist","1.2.0","Prototype Pollution",3
+"CVE-2020-7608","medium","yargs-parser","8.1.0","Prototype Pollution",3
+"CVE-2020-7608","medium","yargs-parser","9.0.2","Prototype Pollution",3
+"CVE-2020-7699","high","express-fileupload","0.0.5","Prototype Pollution",2
+"CVE-2020-7774","high","y18n","3.2.1","Prototype Pollution",2
+"CVE-2020-7774","high","y18n","4.0.0","Prototype Pollution",2
+"CVE-2020-7788","high","ini","1.1.0","Prototype Pollution",2
+"CVE-2020-7788","high","ini","1.3.5","Prototype Pollution",2
+"CVE-2020-8158","high","typeorm","0.2.24","Prototype Pollution",2
+"CVE-2020-8203","high","lodash","4.17.10","Prototype Pollution",2
+"CVE-2020-8203","high","lodash","4.17.4","Prototype Pollution",2
+"CVE-2020-8244","high","bl","2.2.0","Uninitialized Memory Exposure",2
+"CVE-2021-23337","high","lodash","4.17.10","Code Injection",2
+"CVE-2021-23337","high","lodash","4.17.4","Code Injection",2
+"CVE-2021-23343","medium","path-parse","1.0.5","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2021-23358","medium","underscore","1.9.1","Arbitrary Code Injection",3
+"CVE-2021-23362","medium","hosted-git-info","2.6.0","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2021-23369","high","handlebars","4.0.11","Remote Code Execution (RCE)",2
+"CVE-2021-23369","high","handlebars","4.0.14","Remote Code Execution (RCE)",2
+"CVE-2021-23383","medium","handlebars","4.0.11","Prototype Pollution",3
+"CVE-2021-23383","medium","handlebars","4.0.14","Prototype Pollution",3
+"CVE-2021-23438","medium","mpath","0.1.1","Prototype Pollution",3
+"CVE-2021-23440","high","set-value","0.4.3","Prototype Pollution",2
+"CVE-2021-23440","high","set-value","2.0.0","Prototype Pollution",2
+"CVE-2021-32822","low","hbs","4.0.4","Information Exposure",4
+"CVE-2021-3765","medium","validator","13.5.2","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2021-3807","high","ansi-regex","3.0.0","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2021-3807","high","ansi-regex","4.1.0","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2021-3807","high","ansi-regex","5.0.0","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2021-3918","high","json-schema","0.2.3","Prototype Pollution",2
+"CVE-2021-4264","high","dustjs-linkedin","2.5.0","Prototype Pollution",2
+"CVE-2021-43138","high","async","2.6.3","Prototype Pollution",2
+"CVE-2021-44906","low","minimist","0.0.10","Prototype Pollution",4
+"CVE-2021-44906","low","minimist","0.0.8","Prototype Pollution",4
+"CVE-2021-44906","low","minimist","1.2.0","Prototype Pollution",4
+"CVE-2021-44906","low","minimist","1.2.5","Prototype Pollution",4
+"CVE-2022-21680","medium","marked","0.3.5","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2022-21681","medium","marked","0.3.5","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2022-24434","high","dicer","0.3.0","Denial of Service (DoS)",2
+"CVE-2022-24785","high","moment","2.15.1","Directory Traversal",2
+"CVE-2022-24999","high","qs","2.2.4","Prototype Poisoning",2
+"CVE-2022-24999","high","qs","2.4.2","Prototype Poisoning",2
+"CVE-2022-24999","high","qs","6.5.2","Prototype Poisoning",2
+"CVE-2022-2564","high","mongoose","4.2.4","Prototype Pollution",2
+"CVE-2022-25883","high","semver","1.1.4","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2022-25883","high","semver","5.5.0","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2022-25883","high","semver","5.7.0","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2022-27140","medium","express-fileupload","0.0.5","Arbitrary File Upload",3
+"CVE-2022-27261","medium","express-fileupload","0.0.5","Arbitrary File Upload",3
+"CVE-2022-29078","high","ejs","0.8.8","Remote Code Execution (RCE)",2
+"CVE-2022-29078","high","ejs","1.0.0","Remote Code Execution (RCE)",2
+"CVE-2022-3517","medium","minimatch","3.0.4","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2022-38900","high","decode-uri-component","0.2.0","Denial of Service (DoS)",2
+"CVE-2023-0842","medium","xml2js","0.4.23","Prototype Pollution",3
+"CVE-2023-26136","medium","tough-cookie","2.4.3","Prototype Pollution",3
+"CVE-2023-28155","medium","request","2.88.0","Server-side Request Forgery (SSRF)",3
+"CVE-2023-3696","high","mongoose","4.2.4","Prototype Pollution",2
+"CVE-2023-45133","critical","babel-traverse","6.26.0","Incomplete List of Disallowed Inputs",1
+"CVE-2024-21538","high","cross-spawn","4.0.2","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2024-21538","high","cross-spawn","5.1.0","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2024-29041","medium","express","4.12.4","Open Redirect",3
+"CVE-2024-33883","medium","ejs","0.8.8","Improper Control of Dynamically-Managed Code Resources",3
+"CVE-2024-33883","medium","ejs","1.0.0","Improper Control of Dynamically-Managed Code Resources",3
+"CVE-2024-4067","medium","micromatch","3.1.10","Inefficient Regular Expression Complexity",3
+"CVE-2024-4068","high","braces","2.3.2","Excessive Platform Resource Consumption within a Loop",2
+"CVE-2024-43796","medium","express","4.12.4","Cross-site Scripting",3
+"CVE-2024-43799","low","send","0.12.3","Cross-site Scripting",4
+"CVE-2024-43800","low","serve-static","1.9.3","Cross-site Scripting",4
+"CVE-2024-45296","medium","path-to-regexp","0.1.3","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2024-45590","high","body-parser","1.9.0","Asymmetric Resource Consumption (Amplification)",2
+"CVE-2024-47764","medium","cookie","0.1.2","Cross-site Scripting (XSS)",3
+"CVE-2024-47764","medium","cookie","0.4.1","Cross-site Scripting (XSS)",3
+"CVE-2024-52798","medium","path-to-regexp","0.1.3","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2024-53900","high","mongoose","4.2.4","Improper Neutralization of Special Elements in Data Query Logic",2
+"CVE-2025-12758","high","validator","13.5.2","Incomplete Filtering of One or More Instances of Special Elements",2
+"CVE-2025-13465","medium","lodash","4.17.10","Prototype Pollution",3
+"CVE-2025-13465","medium","lodash","4.17.21","Prototype Pollution",3
+"CVE-2025-13465","medium","lodash","4.17.4","Prototype Pollution",3
+"CVE-2025-15284","high","qs","2.2.4","Allocation of Resources Without Limits or Throttling",2
+"CVE-2025-15284","high","qs","2.4.2","Allocation of Resources Without Limits or Throttling",2
+"CVE-2025-15284","high","qs","6.5.2","Allocation of Resources Without Limits or Throttling",2
+"CVE-2025-23061","high","mongoose","4.2.4","Improper Neutralization of Special Elements in Data Query Logic",2
+"CVE-2025-56200","medium","validator","13.5.2","Improper Validation of Specified Type of Input",3
+"CVE-2025-5889","low","brace-expansion","1.1.11","Regular Expression Denial of Service (ReDoS)",4
+"CVE-2025-60542","medium","typeorm","0.2.24","SQL Injection",3
+"CVE-2025-64718","medium","js-yaml","3.13.1","Prototype Pollution",3
+"CVE-2025-69873","high","ajv","6.10.2","Regular Expression Denial of Service (ReDoS)",2
+"CVE-2025-7339","medium","on-headers","1.0.2","Improper Handling of Unexpected Data Type",3
+"CVE-2025-7783","critical","form-data","2.3.3","Predictable Value Range from Previous Values",1
+"CVE-2025-9288","critical","sha.js","2.4.11","Function Call With Incorrect Argument Type",1
+"CVE-2026-24001","medium","diff","1.4.0","Regular Expression Denial of Service (ReDoS)",3
+"CVE-2026-26996","high","minimatch","3.0.4","Regular Expression Denial of Service (ReDoS)",2
+"GHSA-4xcv-9jjx-gfj3","medium","mem","1.1.0","Denial of Service (DoS)",3
+"GHSA-57cf-349j-352g","high","npmconf","0.0.24","Uninitialized Memory Exposure",2
+"GHSA-6r5x-hmgg-7h53","high","handlebars","4.0.11","Prototype Pollution",2
+"GHSA-7wwv-vh3v-89cq","medium","highlight.js","9.18.1","Regular Expression Denial of Service (ReDoS)",3
+"GHSA-8wp3-cp9v-44fm","high","marked","0.3.5","Cross-site Scripting (XSS)",2
+"GHSA-g9r4-xpmj-mj65","critical","handlebars","4.0.11","Prototype Pollution",1
+"GHSA-g9r4-xpmj-mj65","critical","handlebars","4.0.14","Prototype Pollution",1
+"GHSA-mh5c-679w-hh4r","high","mongodb","2.0.46","Denial of Service (DoS)",2
+"GHSA-q3w9-g74q-vp5f","high","express-fileupload","0.0.5","Denial of Service (DoS)",2
+"GHSA-q42p-pg8m-cqh6","high","handlebars","4.0.11","Prototype Pollution",2
+"GHSA-r5xw-q988-826m","medium","mongoose","4.2.4","Remote Memory Exposure",3
+"GHSA-wjmf-58vc-xqjr","medium","marked","0.3.5","Cross-site Scripting (XSS)",3
+"SNYK-JS-ADMZIP-1065796","high","adm-zip","0.4.7","Directory Traversal",2
+"SNYK-JS-EJS-1049328","medium","ejs","0.8.8","Arbitrary Code Injection",3
+"SNYK-JS-EJS-1049328","medium","ejs","1.0.0","Arbitrary Code Injection",3
+"SNYK-JS-HANDLEBARS-567742","medium","handlebars","4.0.11","Prototype Pollution",3
+"SNYK-JS-HANDLEBARS-567742","medium","handlebars","4.0.14","Prototype Pollution",3
+"SNYK-JS-INFLIGHT-6095116","medium","inflight","1.0.6","Missing Release of Resource after Effective Lifetime",3
+"SNYK-JS-ISTANBULREPORTS-2328088","medium","istanbul-reports","1.4.0","Reverse Tabnabbing",3
+"SNYK-JS-LODASH-608086","high","lodash","4.17.10","Prototype Pollution",2
+"SNYK-JS-LODASH-608086","high","lodash","4.17.4","Prototype Pollution",2
+"SNYK-JS-LODASH-6139239","high","lodash","4.17.10","Prototype Pollution",2
+"SNYK-JS-LODASH-6139239","high","lodash","4.17.4","Prototype Pollution",2
+"SNYK-JS-MARKED-174116","medium","marked","0.3.5","Regular Expression Denial of Service (ReDoS)",3
+"SNYK-JS-MARKED-451540","medium","marked","0.3.5","Regular Expression Denial of Service (ReDoS)",3
+"SNYK-JS-MARKED-584281","medium","marked","0.3.5","Regular Expression Denial of Service (ReDoS)",3
+"SNYK-JS-MONGOOSE-1086688","medium","mongoose","4.2.4","Prototype Pollution",3
+"SNYK-JS-MQUERY-1089718","high","mquery","1.6.3","Prototype Pollution",2
+"SNYK-JS-UGLIFYJS-1727251","medium","uglify-js","2.8.29","Regular Expression Denial of Service (ReDoS)",3
+"SNYK-JS-UGLIFYJS-1727251","medium","uglify-js","3.13.9","Regular Expression Denial of Service (ReDoS)",3
+"SNYK-JS-UNSETVALUE-2400660","high","unset-value","1.0.0","Prototype Pollution",2
+"SNYK-JS-VALIDATOR-1090599","medium","validator","13.5.2","Regular Expression Denial of Service (ReDoS)",3
+"SNYK-JS-VALIDATOR-1090601","medium","validator","13.5.2","Regular Expression Denial of Service (ReDoS)",3
+"SNYK-JS-VALIDATOR-1090602","medium","validator","13.5.2","Regular Expression Denial of Service (ReDoS)",3
+"npm:dustjs-linkedin:20160819","high","dustjs-linkedin","2.5.0","Code Injection",2
+"npm:moment:20161019","medium","moment","2.15.1","Regular Expression Denial of Service (ReDoS)",3
